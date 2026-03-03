@@ -1,0 +1,6 @@
+2026/02/24-14:21:06.594 6bc8 Reusing MANIFEST D:\apiserver\wa bot\tokens\wa-bot\Default\Local Storage\leveldb/MANIFEST-000001
+2026/02/24-14:21:06.599 6bc8 Recovering log #3
+2026/02/24-14:21:06.601 6bc8 Reusing old log D:\apiserver\wa bot\tokens\wa-bot\Default\Local Storage\leveldb/000003.log 
+2026/02/24-14:54:08.050 14e8 Level-0 table #5: started
+2026/02/24-14:54:08.058 14e8 Level-0 table #5: 15823 bytes OK
+2026/02/24-14:54:08.061 14e8 Delete type=0 #3
