@@ -1,0 +1,8 @@
+-qwC2%Ps2u1%s%uN0%I0p3DaK0H0%kf2A25000%f#f -F "" -%F "" -%l "en, *" -%X https://smarthr.co.in/demo/html/template/index https://smarthr.co.in/demo/html/template/index -O1 "D:\Aplikasi\hr\HR" +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar +https://smarthr.co.in/demo/html/template/index
+File generated automatically on Tue, 03 Mar 2026 13:46:54, do NOT edit
+
+To update a mirror, just launch httrack without any parameters
+The existing cache will be used (and modified)
+To have other options, retype all parameters and launch HTTrack
+To continue an interrupted mirror, just launch httrack without any parameters
+
